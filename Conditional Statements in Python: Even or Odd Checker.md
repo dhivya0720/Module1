@@ -25,3 +25,4 @@ else:
 
 
 ## Result
+The Python program to find whether a number is even or odd using if...else statements was executed successfully and the output was verified.
